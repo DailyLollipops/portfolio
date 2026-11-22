@@ -87,7 +87,7 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 2758322,
+    "bytes": 2758376,
     "pct": 15.5,
     "projects": [
       "DailyLollipops/mitchell-chiropractic-wellness",
@@ -215,34 +215,6 @@ export const githubStats: GithubStats = {
     }
   ],
   "calendar": [
-    {
-    "date": "2025-11-16",
-    "count": 12
-    },
-    {
-    "date": "2025-11-17",
-    "count": 0
-    },
-    {
-    "date": "2025-11-18",
-    "count": 1
-    },
-    {
-    "date": "2025-11-19",
-    "count": 3
-    },
-    {
-    "date": "2025-11-20",
-    "count": 0
-    },
-    {
-    "date": "2025-11-21",
-    "count": 2
-    },
-    {
-    "date": "2025-11-22",
-    "count": 1
-    },
     {
     "date": "2025-11-23",
     "count": 0
@@ -1698,7 +1670,11 @@ export const githubStats: GithubStats = {
     {
     "date": "2026-11-21",
     "count": 0
+    },
+    {
+    "date": "2026-11-22",
+    "count": 0
     }
   ],
-  "updatedAt": "2026-11-21T05:29:56.951Z"
+  "updatedAt": "2026-11-22T04:55:32.737Z"
 };

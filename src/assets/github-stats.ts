@@ -30,8 +30,8 @@ export const githubStats: GithubStats = {
   "languages": [
     {
     "name": "Python",
-    "bytes": 4170175,
-    "pct": 20.3,
+    "bytes": 4299301,
+    "pct": 20.7,
     "projects": [
       "mitchell-chiropractic-wellness/admin-dashboard",
       "DailyLollipops/mitchell-chiropractic-wellness",
@@ -70,7 +70,7 @@ export const githubStats: GithubStats = {
     {
     "name": "Dart",
     "bytes": 3887098,
-    "pct": 18.9,
+    "pct": 18.7,
     "projects": [
       "vclane/vclane-client",
       "grassxpert/ugnay",
@@ -87,8 +87,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 3138534,
-    "pct": 15.3,
+    "bytes": 3220788,
+    "pct": 15.5,
     "projects": [
       "mitchell-chiropractic-wellness/site",
       "mitchell-chiropractic-wellness/admin-dashboard",
@@ -109,8 +109,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "CSS",
-    "bytes": 2359308,
-    "pct": 11.5,
+    "bytes": 2360012,
+    "pct": 11.4,
     "projects": [
       "mitchell-chiropractic-wellness/site",
       "devistlab/site",
@@ -133,8 +133,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "HTML",
-    "bytes": 2182515,
-    "pct": 10.6,
+    "bytes": 2182179,
+    "pct": 10.5,
     "projects": [
       "mitchell-chiropractic-wellness/admin-dashboard",
       "devistlab/site",
@@ -170,8 +170,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "JavaScript",
-    "bytes": 2112254,
-    "pct": 10.3,
+    "bytes": 2116898,
+    "pct": 10.2,
     "projects": [
       "mitchell-chiropractic-wellness/site",
       "mitchell-chiropractic-wellness/admin-dashboard",
@@ -211,7 +211,7 @@ export const githubStats: GithubStats = {
     {
     "name": "PHP",
     "bytes": 667990,
-    "pct": 3.3,
+    "pct": 3.2,
     "projects": [
       "DailyLollipops/medbot",
       "DailyLollipops/BLTS",
@@ -1697,7 +1697,11 @@ export const githubStats: GithubStats = {
     {
     "date": "2026-11-26",
     "count": 1
+    },
+    {
+    "date": "2026-11-27",
+    "count": 0
     }
   ],
-  "updatedAt": "2026-11-26T06:43:31.202Z"
+  "updatedAt": "2026-11-27T06:34:54.455Z"
 };

@@ -87,7 +87,7 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 3220788,
+    "bytes": 3220842,
     "pct": 15.5,
     "projects": [
       "mitchell-chiropractic-wellness/site",
@@ -1701,7 +1701,11 @@ export const githubStats: GithubStats = {
     {
     "date": "2026-11-27",
     "count": 0
+    },
+    {
+    "date": "2026-11-28",
+    "count": 0
     }
   ],
-  "updatedAt": "2026-11-27T06:34:54.455Z"
+  "updatedAt": "2026-11-28T06:09:21.176Z"
 };

@@ -87,7 +87,7 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 3220842,
+    "bytes": 3220896,
     "pct": 15.5,
     "projects": [
       "mitchell-chiropractic-wellness/site",
@@ -222,34 +222,6 @@ export const githubStats: GithubStats = {
     }
   ],
   "calendar": [
-    {
-    "date": "2025-11-23",
-    "count": 0
-    },
-    {
-    "date": "2025-11-24",
-    "count": 15
-    },
-    {
-    "date": "2025-11-25",
-    "count": 17
-    },
-    {
-    "date": "2025-11-26",
-    "count": 9
-    },
-    {
-    "date": "2025-11-27",
-    "count": 13
-    },
-    {
-    "date": "2025-11-28",
-    "count": 0
-    },
-    {
-    "date": "2025-11-29",
-    "count": 0
-    },
     {
     "date": "2025-11-30",
     "count": 8
@@ -1705,7 +1677,11 @@ export const githubStats: GithubStats = {
     {
     "date": "2026-11-28",
     "count": 0
+    },
+    {
+    "date": "2026-11-29",
+    "count": 0
     }
   ],
-  "updatedAt": "2026-11-28T06:09:21.176Z"
+  "updatedAt": "2026-11-29T05:28:27.060Z"
 };

@@ -21,7 +21,7 @@ export const githubStats: GithubStats = {
   "login": "DailyLollipops",
   "avatarUrl": "https://avatars.githubusercontent.com/u/112395645?u=c8d1cd34e4479cb553571c347a8343cc2231eed4&v=4",
   "followers": 4,
-  "totalContributions": 681,
+  "totalContributions": 682,
   "totalCommits": 129,
   "repositories": 56,
   "publicRepos": 15,
@@ -30,8 +30,8 @@ export const githubStats: GithubStats = {
   "languages": [
     {
     "name": "Python",
-    "bytes": 4299301,
-    "pct": 20.7,
+    "bytes": 4374154,
+    "pct": 21,
     "projects": [
       "mitchell-chiropractic-wellness/admin-dashboard",
       "DailyLollipops/mitchell-chiropractic-wellness",
@@ -70,7 +70,7 @@ export const githubStats: GithubStats = {
     {
     "name": "Dart",
     "bytes": 3887098,
-    "pct": 18.7,
+    "pct": 18.6,
     "projects": [
       "vclane/vclane-client",
       "grassxpert/ugnay",
@@ -87,7 +87,7 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 3220569,
+    "bytes": 3234710,
     "pct": 15.5,
     "projects": [
       "mitchell-chiropractic-wellness/site",
@@ -110,7 +110,7 @@ export const githubStats: GithubStats = {
     {
     "name": "CSS",
     "bytes": 2360012,
-    "pct": 11.4,
+    "pct": 11.3,
     "projects": [
       "mitchell-chiropractic-wellness/site",
       "devistlab/site",
@@ -1684,8 +1684,12 @@ export const githubStats: GithubStats = {
     },
     {
     "date": "2026-11-30",
-    "count": 1
+    "count": 2
+    },
+    {
+    "date": "2026-12-01",
+    "count": 0
     }
   ],
-  "updatedAt": "2026-11-30T05:59:26.466Z"
+  "updatedAt": "2026-12-01T14:06:11.769Z"
 };

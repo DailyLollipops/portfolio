@@ -30,8 +30,8 @@ export const githubStats: GithubStats = {
   "languages": [
     {
     "name": "Python",
-    "bytes": 4374154,
-    "pct": 21,
+    "bytes": 4562743,
+    "pct": 21.5,
     "projects": [
       "mitchell-chiropractic-wellness/admin-dashboard",
       "DailyLollipops/mitchell-chiropractic-wellness",
@@ -70,7 +70,7 @@ export const githubStats: GithubStats = {
     {
     "name": "Dart",
     "bytes": 3887098,
-    "pct": 18.6,
+    "pct": 18.3,
     "projects": [
       "vclane/vclane-client",
       "grassxpert/ugnay",
@@ -87,8 +87,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 3234710,
-    "pct": 15.5,
+    "bytes": 3446697,
+    "pct": 16.2,
     "projects": [
       "mitchell-chiropractic-wellness/site",
       "mitchell-chiropractic-wellness/admin-dashboard",
@@ -110,7 +110,7 @@ export const githubStats: GithubStats = {
     {
     "name": "CSS",
     "bytes": 2360012,
-    "pct": 11.3,
+    "pct": 11.1,
     "projects": [
       "mitchell-chiropractic-wellness/site",
       "devistlab/site",
@@ -134,7 +134,7 @@ export const githubStats: GithubStats = {
     {
     "name": "HTML",
     "bytes": 2182179,
-    "pct": 10.5,
+    "pct": 10.3,
     "projects": [
       "mitchell-chiropractic-wellness/admin-dashboard",
       "devistlab/site",
@@ -171,7 +171,7 @@ export const githubStats: GithubStats = {
     {
     "name": "JavaScript",
     "bytes": 2117917,
-    "pct": 10.2,
+    "pct": 10,
     "projects": [
       "mitchell-chiropractic-wellness/site",
       "mitchell-chiropractic-wellness/admin-dashboard",
@@ -199,7 +199,7 @@ export const githubStats: GithubStats = {
     {
     "name": "Blade",
     "bytes": 766470,
-    "pct": 3.7,
+    "pct": 3.6,
     "projects": [
       "DailyLollipops/medbot",
       "DailyLollipops/BLTS",
@@ -211,7 +211,7 @@ export const githubStats: GithubStats = {
     {
     "name": "PHP",
     "bytes": 667990,
-    "pct": 3.2,
+    "pct": 3.1,
     "projects": [
       "DailyLollipops/medbot",
       "DailyLollipops/BLTS",
@@ -1689,7 +1689,15 @@ export const githubStats: GithubStats = {
     {
     "date": "2026-12-01",
     "count": 0
+    },
+    {
+    "date": "2026-12-02",
+    "count": 0
+    },
+    {
+    "date": "2026-12-03",
+    "count": 0
     }
   ],
-  "updatedAt": "2026-12-01T14:06:11.769Z"
+  "updatedAt": "2026-12-02T19:57:17.045Z"
 };

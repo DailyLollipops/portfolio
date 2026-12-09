@@ -21,7 +21,7 @@ export const githubStats: GithubStats = {
   "login": "DailyLollipops",
   "avatarUrl": "https://avatars.githubusercontent.com/u/112395645?u=c8d1cd34e4479cb553571c347a8343cc2231eed4&v=4",
   "followers": 4,
-  "totalContributions": 753,
+  "totalContributions": 786,
   "totalCommits": 129,
   "repositories": 57,
   "publicRepos": 15,
@@ -30,8 +30,8 @@ export const githubStats: GithubStats = {
   "languages": [
     {
     "name": "Python",
-    "bytes": 10907291,
-    "pct": 34,
+    "bytes": 11056626,
+    "pct": 34.2,
     "projects": [
       "devistlab/aimploy",
       "mitchell-chiropractic-wellness/admin-dashboard",
@@ -70,8 +70,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 5782908,
-    "pct": 18,
+    "bytes": 5801191,
+    "pct": 17.9,
     "projects": [
       "devistlab/aimploy",
       "mitchell-chiropractic-wellness/site",
@@ -94,7 +94,7 @@ export const githubStats: GithubStats = {
     {
     "name": "Dart",
     "bytes": 3887098,
-    "pct": 12.1,
+    "pct": 12,
     "projects": [
       "vclane/vclane-client",
       "grassxpert/ugnay",
@@ -112,7 +112,7 @@ export const githubStats: GithubStats = {
     {
     "name": "HTML",
     "bytes": 3701528,
-    "pct": 11.6,
+    "pct": 11.4,
     "projects": [
       "devistlab/aimploy",
       "mitchell-chiropractic-wellness/admin-dashboard",
@@ -150,7 +150,7 @@ export const githubStats: GithubStats = {
     {
     "name": "JavaScript",
     "bytes": 2597841,
-    "pct": 8.1,
+    "pct": 8,
     "projects": [
       "devistlab/aimploy",
       "mitchell-chiropractic-wellness/site",
@@ -179,7 +179,7 @@ export const githubStats: GithubStats = {
     {
     "name": "CSS",
     "bytes": 2361463,
-    "pct": 7.4,
+    "pct": 7.3,
     "projects": [
       "devistlab/aimploy",
       "mitchell-chiropractic-wellness/site",
@@ -1693,8 +1693,12 @@ export const githubStats: GithubStats = {
     },
     {
     "date": "2026-12-08",
-    "count": 16
+    "count": 42
+    },
+    {
+    "date": "2026-12-09",
+    "count": 7
     }
   ],
-  "updatedAt": "2026-12-08T09:42:56.685Z"
+  "updatedAt": "2026-12-09T09:29:03.138Z"
 };

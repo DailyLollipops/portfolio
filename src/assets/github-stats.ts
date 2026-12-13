@@ -21,7 +21,7 @@ export const githubStats: GithubStats = {
   "login": "DailyLollipops",
   "avatarUrl": "https://avatars.githubusercontent.com/u/112395645?u=c8d1cd34e4479cb553571c347a8343cc2231eed4&v=4",
   "followers": 4,
-  "totalContributions": 826,
+  "totalContributions": 836,
   "totalCommits": 129,
   "repositories": 57,
   "publicRepos": 15,
@@ -30,8 +30,8 @@ export const githubStats: GithubStats = {
   "languages": [
     {
     "name": "Python",
-    "bytes": 12930319,
-    "pct": 37.2,
+    "bytes": 13587129,
+    "pct": 38.2,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -70,8 +70,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 6255425,
-    "pct": 18,
+    "bytes": 6417785,
+    "pct": 18.1,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -94,7 +94,7 @@ export const githubStats: GithubStats = {
     {
     "name": "Dart",
     "bytes": 3887098,
-    "pct": 11.2,
+    "pct": 10.9,
     "projects": [
       "vclane/vclane-client",
       "grassxpert/ugnay",
@@ -112,7 +112,7 @@ export const githubStats: GithubStats = {
     {
     "name": "HTML",
     "bytes": 3701528,
-    "pct": 10.7,
+    "pct": 10.4,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -150,7 +150,7 @@ export const githubStats: GithubStats = {
     {
     "name": "JavaScript",
     "bytes": 2597841,
-    "pct": 7.5,
+    "pct": 7.3,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -179,7 +179,7 @@ export const githubStats: GithubStats = {
     {
     "name": "CSS",
     "bytes": 2361463,
-    "pct": 6.8,
+    "pct": 6.6,
     "projects": [
       "devistlab/aimploy",
       "mitchell-chiropractic-wellness/site",
@@ -227,34 +227,6 @@ export const githubStats: GithubStats = {
     }
   ],
   "calendar": [
-    {
-    "date": "2025-12-07",
-    "count": 1
-    },
-    {
-    "date": "2025-12-08",
-    "count": 0
-    },
-    {
-    "date": "2025-12-09",
-    "count": 5
-    },
-    {
-    "date": "2025-12-10",
-    "count": 5
-    },
-    {
-    "date": "2025-12-11",
-    "count": 1
-    },
-    {
-    "date": "2025-12-12",
-    "count": 16
-    },
-    {
-    "date": "2025-12-13",
-    "count": 6
-    },
     {
     "date": "2025-12-14",
     "count": 12
@@ -1709,8 +1681,12 @@ export const githubStats: GithubStats = {
     },
     {
     "date": "2026-12-12",
-    "count": 1
+    "count": 5
+    },
+    {
+    "date": "2026-12-13",
+    "count": 6
     }
   ],
-  "updatedAt": "2026-12-12T13:34:46.764Z"
+  "updatedAt": "2026-12-13T11:32:09.224Z"
 };

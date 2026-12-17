@@ -21,7 +21,7 @@ export const githubStats: GithubStats = {
   "login": "DailyLollipops",
   "avatarUrl": "https://avatars.githubusercontent.com/u/112395645?u=c8d1cd34e4479cb553571c347a8343cc2231eed4&v=4",
   "followers": 4,
-  "totalContributions": 818,
+  "totalContributions": 826,
   "totalCommits": 129,
   "repositories": 57,
   "publicRepos": 15,
@@ -30,8 +30,8 @@ export const githubStats: GithubStats = {
   "languages": [
     {
     "name": "Python",
-    "bytes": 13633586,
-    "pct": 38.3,
+    "bytes": 14192089,
+    "pct": 40,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -70,8 +70,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 6441913,
-    "pct": 18.1,
+    "bytes": 7129493,
+    "pct": 20.1,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -94,7 +94,7 @@ export const githubStats: GithubStats = {
     {
     "name": "Dart",
     "bytes": 3887098,
-    "pct": 10.9,
+    "pct": 11,
     "projects": [
       "vclane/vclane-client",
       "grassxpert/ugnay",
@@ -110,9 +110,63 @@ export const githubStats: GithubStats = {
     ]
     },
     {
+    "name": "JavaScript",
+    "bytes": 2559233,
+    "pct": 7.2,
+    "projects": [
+      "DailyLollipops/fast-web-admin-template",
+      "devistlab/aimploy",
+      "mitchell-chiropractic-wellness/site",
+      "mitchell-chiropractic-wellness/admin-dashboard",
+      "devistlab/site",
+      "DailyLollipops/mitchell-chiropractic-wellness",
+      "DailyLollipops/portfolio",
+      "DailyLollipops/vtsclinic-lead-dashboard",
+      "wifilink/wifi-link",
+      "DailyLollipops/petromaxx-admin",
+      "DailyLollipops/dole-pulse",
+      "DailyLollipops/medbot",
+      "DailyLollipops/BLTS",
+      "DailyLollipops/alaga",
+      "DailyLollipops/SGLG-Tracker",
+      "DailyLollipops/depedfilemanager",
+      "DailyLollipops/boattracker",
+      "DailyLollipops/mswdash",
+      "DailyLollipops/quizwatch-web",
+      "DailyLollipops/urs_umbrella_web",
+      "DailyLollipops/turmeric-server",
+      "DailyLollipops/starchstar-server"
+    ]
+    },
+    {
+    "name": "CSS",
+    "bytes": 2361463,
+    "pct": 6.7,
+    "projects": [
+      "devistlab/aimploy",
+      "mitchell-chiropractic-wellness/site",
+      "devistlab/site",
+      "DailyLollipops/mitchell-chiropractic-wellness",
+      "DailyLollipops/portfolio",
+      "grassxpert/ugnay",
+      "DailyLollipops/medbot",
+      "DailyLollipops/BLTS",
+      "DailyLollipops/SGLG-Tracker",
+      "DailyLollipops/depedfilemanager",
+      "DailyLollipops/boattracker",
+      "DailyLollipops/schedulock",
+      "DailyLollipops/mswdash",
+      "DailyLollipops/smartbin",
+      "DailyLollipops/quizwatch-web",
+      "DailyLollipops/urs_umbrella_web",
+      "DailyLollipops/turmeric-server",
+      "DailyLollipops/starchstar-server"
+    ]
+    },
+    {
     "name": "HTML",
-    "bytes": 3701528,
-    "pct": 10.4,
+    "bytes": 2332327,
+    "pct": 6.6,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -145,60 +199,6 @@ export const githubStats: GithubStats = {
       "DailyLollipops/turmeric-server",
       "DailyLollipops/starchstar-server",
       "DailyLollipops/starchstar-app"
-    ]
-    },
-    {
-    "name": "JavaScript",
-    "bytes": 2597841,
-    "pct": 7.3,
-    "projects": [
-      "DailyLollipops/fast-web-admin-template",
-      "devistlab/aimploy",
-      "mitchell-chiropractic-wellness/site",
-      "mitchell-chiropractic-wellness/admin-dashboard",
-      "devistlab/site",
-      "DailyLollipops/mitchell-chiropractic-wellness",
-      "DailyLollipops/portfolio",
-      "DailyLollipops/vtsclinic-lead-dashboard",
-      "wifilink/wifi-link",
-      "DailyLollipops/petromaxx-admin",
-      "DailyLollipops/dole-pulse",
-      "DailyLollipops/medbot",
-      "DailyLollipops/BLTS",
-      "DailyLollipops/alaga",
-      "DailyLollipops/SGLG-Tracker",
-      "DailyLollipops/depedfilemanager",
-      "DailyLollipops/boattracker",
-      "DailyLollipops/mswdash",
-      "DailyLollipops/quizwatch-web",
-      "DailyLollipops/urs_umbrella_web",
-      "DailyLollipops/turmeric-server",
-      "DailyLollipops/starchstar-server"
-    ]
-    },
-    {
-    "name": "CSS",
-    "bytes": 2361463,
-    "pct": 6.6,
-    "projects": [
-      "devistlab/aimploy",
-      "mitchell-chiropractic-wellness/site",
-      "devistlab/site",
-      "DailyLollipops/mitchell-chiropractic-wellness",
-      "DailyLollipops/portfolio",
-      "grassxpert/ugnay",
-      "DailyLollipops/medbot",
-      "DailyLollipops/BLTS",
-      "DailyLollipops/SGLG-Tracker",
-      "DailyLollipops/depedfilemanager",
-      "DailyLollipops/boattracker",
-      "DailyLollipops/schedulock",
-      "DailyLollipops/mswdash",
-      "DailyLollipops/smartbin",
-      "DailyLollipops/quizwatch-web",
-      "DailyLollipops/urs_umbrella_web",
-      "DailyLollipops/turmeric-server",
-      "DailyLollipops/starchstar-server"
     ]
     },
     {
@@ -1697,8 +1697,12 @@ export const githubStats: GithubStats = {
     },
     {
     "date": "2026-12-16",
-    "count": 3
+    "count": 6
+    },
+    {
+    "date": "2026-12-17",
+    "count": 5
     }
   ],
-  "updatedAt": "2026-12-16T10:56:21.459Z"
+  "updatedAt": "2026-12-17T04:33:21.436Z"
 };

@@ -21,7 +21,7 @@ export const githubStats: GithubStats = {
   "login": "DailyLollipops",
   "avatarUrl": "https://avatars.githubusercontent.com/u/112395645?u=c8d1cd34e4479cb553571c347a8343cc2231eed4&v=4",
   "followers": 4,
-  "totalContributions": 849,
+  "totalContributions": 853,
   "totalCommits": 129,
   "repositories": 57,
   "publicRepos": 15,
@@ -30,7 +30,7 @@ export const githubStats: GithubStats = {
   "languages": [
     {
     "name": "Python",
-    "bytes": 14876927,
+    "bytes": 14887992,
     "pct": 40.3,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
@@ -70,8 +70,8 @@ export const githubStats: GithubStats = {
     },
     {
     "name": "TypeScript",
-    "bytes": 7900838,
-    "pct": 21.4,
+    "bytes": 7929466,
+    "pct": 21.5,
     "projects": [
       "DailyLollipops/fast-web-admin-template",
       "devistlab/aimploy",
@@ -227,34 +227,6 @@ export const githubStats: GithubStats = {
     }
   ],
   "calendar": [
-    {
-    "date": "2025-12-21",
-    "count": 0
-    },
-    {
-    "date": "2025-12-22",
-    "count": 9
-    },
-    {
-    "date": "2025-12-23",
-    "count": 7
-    },
-    {
-    "date": "2025-12-24",
-    "count": 2
-    },
-    {
-    "date": "2025-12-25",
-    "count": 0
-    },
-    {
-    "date": "2025-12-26",
-    "count": 0
-    },
-    {
-    "date": "2025-12-27",
-    "count": 1
-    },
     {
     "date": "2025-12-28",
     "count": 0
@@ -1709,8 +1681,12 @@ export const githubStats: GithubStats = {
     },
     {
     "date": "2026-12-26",
-    "count": 0
+    "count": 3
+    },
+    {
+    "date": "2026-12-27",
+    "count": 1
     }
   ],
-  "updatedAt": "2026-12-26T04:29:45.830Z"
+  "updatedAt": "2026-12-27T04:09:56.077Z"
 };
